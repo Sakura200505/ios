@@ -1,0 +1,59 @@
+
+using UnityEngine;
+
+public class BackgroundScroller : MonoBehaviour
+{
+    [Header("ÉXÉNÉçÅ[ÉãÇ≥ÇπÇÈîwåi")]
+    [SerializeField] private RectTransform[] backgrounds;
+
+    [Header("à⁄ìÆë¨ìx")]
+    [SerializeField] private float scrollSpeed = 150f;
+
+    private float backgroundWidth;
+
+    private void Start()
+    {
+        if (backgrounds == null || backgrounds.Length < 2)
+        {
+            Debug.LogError("îwåiÇ2ñáà»è„ê›íËÇµÇƒÇ≠ÇæÇ≥Ç¢");
+            return;
+        }
+
+        backgroundWidth = backgrounds[0].rect.width;
+    }
+
+    private void Update()
+    {
+        if (backgrounds == null || backgrounds.Length < 2)
+            return;
+
+        // îwåiÇâEÇ…à⁄ìÆ
+        foreach (RectTransform bg in backgrounds)
+        {
+            bg.anchoredPosition +=
+                Vector2.right * scrollSpeed * Time.deltaTime;
+        }
+
+        // âEí[Ç‹Ç≈à⁄ìÆÇµÇΩîwåiÇç∂í[Ç÷à⁄ìÆ
+        foreach (RectTransform bg in backgrounds)
+        {
+            if (bg.anchoredPosition.x >= backgroundWidth)
+            {
+                float leftmostX = backgrounds[0].anchoredPosition.x;
+
+                foreach (RectTransform other in backgrounds)
+                {
+                    if (other.anchoredPosition.x < leftmostX)
+                    {
+                        leftmostX = other.anchoredPosition.x;
+                    }
+                }
+
+                bg.anchoredPosition = new Vector2(
+                    leftmostX - backgroundWidth,
+                    bg.anchoredPosition.y
+                );
+            }
+        }
+    }
+}

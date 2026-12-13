@@ -20666,7 +20666,7 @@ MonoBehaviour:
   m_text: TIME
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: -2846187139191842798, guid: dc3a876fc79088e4a8945a395cc69832, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -23608,7 +23608,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WalkMenuUI
   walkMenuPanel: {fileID: 1400635584}
   remainingText: {fileID: 1078627548}
-  timeText: {fileID: 0}
+  timeText: {fileID: 204408477}
 --- !u!222 &1400635588
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -23678,7 +23678,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 7e1c2449f1c9ec6419a5c9942b943569, type: 3}
+  m_Sprite: {fileID: 8934150423210919650, guid: 98e5937a0a6cb6040b7f4c587204a9e1, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -23710,26 +23710,26 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DogUIManager
   dogImage: {fileID: 1418012388}
   dogStages:
-  - normal: {fileID: 21300000, guid: 7e1c2449f1c9ec6419a5c9942b943569, type: 3}
-    hungry: {fileID: 21300000, guid: d2d01947fdfa89641889ac27699ee706, type: 3}
-    dirty: {fileID: 21300000, guid: ed2e8a33b6ab77d4aba036336f18d869, type: 3}
-    stress: {fileID: 21300000, guid: 88a86aef3af3aeb4c9ac18e262ac2a6d, type: 3}
-  - normal: {fileID: 21300000, guid: 10d9eb981c73c5f448f742084c1c3aa5, type: 3}
-    hungry: {fileID: 21300000, guid: 5c2a631cb58f9ac409725c9a089dd2ed, type: 3}
-    dirty: {fileID: 21300000, guid: 1f5b36706f1c7144085e1811f764ad51, type: 3}
-    stress: {fileID: 21300000, guid: 6cfd87c4548d80947b401b60475145d7, type: 3}
-  - normal: {fileID: 21300000, guid: 64727e39a81d8b440a5cd08b9e6bd474, type: 3}
-    hungry: {fileID: 21300000, guid: f4633fa83ed5c864ebec7b02d1311a62, type: 3}
-    dirty: {fileID: 21300000, guid: 5725a259342a8d14093aea81424d1ab4, type: 3}
-    stress: {fileID: 21300000, guid: 1f43a6d3c3992c9489df872938a20cf4, type: 3}
-  - normal: {fileID: 21300000, guid: cb7dc7219280b7c47bb88ce56e655777, type: 3}
-    hungry: {fileID: 21300000, guid: 0ad9cedfd7bd48a478dffb9bc36b84dd, type: 3}
-    dirty: {fileID: 21300000, guid: d4fd436b8d3bf6d4f8c7cd237a0db6c0, type: 3}
-    stress: {fileID: 21300000, guid: 812842c7a44993f43be96bb70536cdef, type: 3}
-  - normal: {fileID: 21300000, guid: 715b92b1ccab742408ad851ec0decf46, type: 3}
-    hungry: {fileID: 21300000, guid: 3ff8f747328bed04eb3a0d7e8a7a7c29, type: 3}
-    dirty: {fileID: 21300000, guid: d1ac39d75656a5840a8d73b2d8f7f609, type: 3}
-    stress: {fileID: 21300000, guid: 16e51071752df0049a9739138c25a961, type: 3}
+  - normal: {fileID: 8934150423210919650, guid: 98e5937a0a6cb6040b7f4c587204a9e1, type: 3}
+    hungry: {fileID: -4839096712792126728, guid: 082b36d470957d64ab3dd26644300ec2, type: 3}
+    dirty: {fileID: -6313829401545663064, guid: be849efca2046de4d830d3482d6d8e83, type: 3}
+    stress: {fileID: 2422316574682041516, guid: 24bad0d289b937a4e9c1f052066bdf42, type: 3}
+  - normal: {fileID: -3356548730355168050, guid: 94a55995030d5224882177ff67d72469, type: 3}
+    hungry: {fileID: -2015004747930402076, guid: 90abeb46bb7720e4ba2dbfb975473974, type: 3}
+    dirty: {fileID: 5342439978276235446, guid: ae3bd8bdb19669049a3b6c26fc858e65, type: 3}
+    stress: {fileID: -7344953676802738559, guid: 52458193427d74a418f81604a063ddec, type: 3}
+  - normal: {fileID: -6199269333100839000, guid: 9500dc3dd8c5d0a40b1dc514bf308eb4, type: 3}
+    hungry: {fileID: -7403343055487128586, guid: ec2cea2cc74d8b444bb18a6ec106919e, type: 3}
+    dirty: {fileID: 3486629775136819087, guid: ed9dfc0285fdb57479cb82dd8706d5f3, type: 3}
+    stress: {fileID: -939198472198007256, guid: 0f89c83033d314746917a46801ce441a, type: 3}
+  - normal: {fileID: 7344029990426002139, guid: 24d60f1b552a523448b40a792905ffc5, type: 3}
+    hungry: {fileID: 1935255924834087133, guid: bfcdbc91cc3f70b4b836c48f4e940fff, type: 3}
+    dirty: {fileID: -34315601065030813, guid: 50f831e76dbf965489171c0855b12718, type: 3}
+    stress: {fileID: -3759079547333300446, guid: 4f48ee33e63f64240a173703ae8c0cbc, type: 3}
+  - normal: {fileID: 2249007498895738920, guid: 7c6e11c47d870bb40976d3b14a1ec5d2, type: 3}
+    hungry: {fileID: -2436159671021714286, guid: bb6d4eea27ceb7a4cae4be78d2a4910f, type: 3}
+    dirty: {fileID: -5227922470728954515, guid: 9798033bc51d50d4786847b9cd40e3dc, type: 3}
+    stress: {fileID: 54569233948636383, guid: c9771548f893b1c4e81d5554335b92d6, type: 3}
 --- !u!114 &1418012391
 MonoBehaviour:
   m_ObjectHideFlags: 0

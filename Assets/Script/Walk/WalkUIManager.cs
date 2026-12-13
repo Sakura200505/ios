@@ -1,3 +1,4 @@
+
 using UnityEngine;
 using TMPro;
 
@@ -14,18 +15,37 @@ public class WalkUIManager : MonoBehaviour
 
     private void Update()
     {
-        // WalkManagerがまだ生成されていない場合
         if (WalkManager.Instance == null)
             return;
 
         bool walking = WalkManager.Instance.isWalking;
 
-        walkPanel.SetActive(walking);
-        petObject.SetActive(!walking);
+        Debug.Log($"WalkScene確認：isWalking={walking} / 残り時間={WalkManager.Instance.GetRemainingTime()}");
 
-        if (!walking)
+        // WalkPanelの表示切り替え
+        if (walkPanel != null)
+        {
+            walkPanel.SetActive(walking);
+        }
+
+        // ペットの表示切り替え
+        if (petObject != null)
+        {
+            petObject.SetActive(!walking);
+        }
+
+        // タイマーが設定されていない場合
+        if (timerText == null)
             return;
 
+        // 散歩していない場合
+        if (!walking)
+        {
+            timerText.text = "00:00";
+            return;
+        }
+
+        // 残り時間を取得
         float remain = WalkManager.Instance.GetRemainingTime();
 
         int minute = Mathf.FloorToInt(remain / 60f);
